@@ -32,8 +32,8 @@ project/
 **Installation**  
 **Clone Repository**  
 ```  
-git clone https://github.com/yourusername/telegram-currency-bot.git  
- cd telegram-currency-bot  
+git clone https://github.com/DavitHarutyunyan147/RateBot.git  
+ cd RateBot  
    
 ```  
 **Create Virtual Environment**  
