@@ -71,6 +71,8 @@ Create a bot using **@BotFather** on Telegram and obtain your bot token.
 Update your token in the project:  
 ```  
 TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"  
+
+Do not commit a real bot token, credentials, or other secrets to the repository. If a token was ever exposed, revoke it through BotFather and generate a new one.
    
 ```  
 **Running the Bot**  
